@@ -307,3 +307,12 @@ However, this project relies on several third-party open-source libraries and ex
 3. **JPEGDEC**: Licensed under the **Apache License 2.0**.
 4. **PicoDVI & Pico SDK**: Licensed under the **BSD-3-Clause License**.
 5. **CustomTkinter**: Licensed under the **MIT License**.
+
+---
+
+## Support / Donate
+
+Enjoying this project? Instead of buying me a coffee, please consider supporting LÖSEV (Foundation for Children with Leukemia) with a donation.
+
+- [Donate to LÖSEV (English)](https://www.losev.org.tr/v6/en)
+- [Donate to LÖSEV (Direct Page — TR)](https://www.losev.org.tr/bagis)
